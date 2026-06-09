@@ -1,0 +1,143 @@
+```html
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BM Chanel - Kill Feed RAN</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:url('background.jpg') center center/cover no-repeat;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+body::before{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.65);
+}
+
+.container{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    max-width:900px;
+    padding:40px;
+}
+
+h1{
+    font-size:4rem;
+    color:#fff;
+    text-shadow:0 0 15px #ff0000;
+    margin-bottom:20px;
+}
+
+.highlight{
+    color:#ffcc00;
+}
+
+.subtitle{
+    font-size:2rem;
+    color:#fff;
+    margin-bottom:30px;
+    text-shadow:0 0 10px #00ffff;
+}
+
+.box{
+    background:rgba(0,0,0,.65);
+    border:2px solid #00ffff;
+    border-radius:20px;
+    padding:30px;
+    backdrop-filter:blur(10px);
+}
+
+.box p{
+    color:#fff;
+    font-size:1.3rem;
+    margin:15px 0;
+}
+
+.price{
+    font-size:3rem;
+    color:#00ff66;
+    font-weight:bold;
+    text-shadow:0 0 15px #00ff66;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:18px 50px;
+    font-size:1.5rem;
+    text-decoration:none;
+    color:#fff;
+    background:linear-gradient(45deg,#ff0000,#ff8800);
+    border-radius:50px;
+    box-shadow:0 0 20px #ff0000;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 35px #ff0000;
+}
+
+.footer{
+    margin-top:25px;
+    color:#fff;
+    font-size:1.2rem;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>💀 Kill Feed <span class="highlight">RAN</span></h1>
+
+    <div class="subtitle">
+        ฆ่าคนยังไม่เก่ง ไม่เป็นไร 😎<br>
+        แต่ Kill Feed ต้องเท่ไว้ก่อน!
+    </div>
+
+    <div class="box">
+
+        <p>🔥 รับทำ Kill Feed เกม RAN ทุกเซิร์ฟเวอร์</p>
+
+        <p>⚡ งานไว ปรับได้ตามสไตล์ที่ต้องการ</p>
+
+        <p>🎯 First Blood • Double Kill • Triple Kill • Quadra Kill • Penta Kill</p>
+
+        <div class="price">
+            เริ่มต้น 150 บาท
+        </div>
+
+        <a href="https://www.facebook.com/nongbeer.indy.35/" class="btn">
+            📩 INBOX เลย
+        </a>
+
+        <div class="footer">
+            "Kill Feed เท่ ๆ มีชัยไปกว่าครึ่ง!" 🔥
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+```
